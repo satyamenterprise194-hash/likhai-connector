@@ -33,7 +33,7 @@ if __name__ == "__main__":
     bot.remove_webhook()
 
     bot.set_webhook(
-        url="https://YOUR-APP-NAME.onrender.com/webhook"
+        url="https://mybot-h7y3.onrender.com"
     )
 
     app.run(host="0.0.0.0", port=5000)
